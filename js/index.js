@@ -1,10 +1,7 @@
-import {UI} from "./UI.js"
-import { TimeHandler } from "./TimeHandler.js";
-UI.init({
-    padre : "container",
-    hijo : "plantilla"
-});
+import { Game } from "./Game.js"
 
-TimeHandler.timeAdder(UI, 4, 3000)
-TimeHandler.timeAdder(UI, 4, 3000)
 
+const simon = new Game()
+
+
+simon.iniciar()

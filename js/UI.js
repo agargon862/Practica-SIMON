@@ -1,16 +1,21 @@
 export const UI = {
-  padre: null,
-  hijo: null,
+  verde: null,
+  rojo: null,
+  amarillo: null,
+  azul: null,
 
   init(config) {
-    UI.padre = document.getElementById(config.padre);
-    UI.hijo = document.getElementById(config.hijo);
+    UI.verde = document.getElementById(config.verde);
+    UI.rojo = document.getElementById(config.rojo);
+    UI.amarillo = document.getElementById(config.amarillo);
+    UI.azul = document.getElementById(config.azul);
   },
 
-  add() {
-    console.log("UI.padre:", UI.padre);
-    console.log("UI.hijo:", UI.hijo);
-    const clone = UI.hijo.cloneNode(true);
-    UI.padre.appendChild(clone);
+  iluminar(color) {
+    color.classList.add("active");
+
+    setTimeout(() => {
+      color.classList.remove("active");
+    }, 300);
   },
 };
